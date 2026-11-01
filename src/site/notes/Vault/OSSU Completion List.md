@@ -12,7 +12,7 @@ ___
 ### Core CS
 ##### Core programming
 - [ ]  [Systematic Program Design]([Systematic Program Design](https://github.com/ossu/computer-science/blob/master/coursepages/spd/README.md))
-      [[Systematic Program design is about\|Systematic Program design is about]]
+	      [[Systematic Program design is about\|Systematic Program design is about]]
 - [ ]  [Class-based Program Design]([Class-based Program Design](https://github.com/ossu/computer-science/blob/master/coursepages/class-based/README.md))
 - [ ]  [Programming Languages](https://courses.cs.washington.edu/courses/cse341/19sp/#lectures)
 - [ ]  [Object-Oriented Design](https://course.ccs.neu.edu/cs3500f19/)
@@ -37,8 +37,8 @@ ___
 - [ ]  [Principles of Secure Coding](https://www.coursera.org/learn/secure-coding-principles)
 - [ ]  [Identifying Security Vulnerabilities](https://www.coursera.org/learn/identifying-security-vulnerabilities)
 Choose **one** of the following:
-- [ ]  [Identifying Security Vulnerabilities in C/C++ Programming](https://www.coursera.org/learn/identifying-security-vulnerabilities-c-programming) | 4 weeks | 5 hours/week | - | [chat](https://discord.gg/Vbxce7A)
-- [ ]  [Exploiting and Securing Vulnerabilities in Java Applications](https://www.coursera.org/learn/exploiting-securing-vulnerabilities-java-applications) | 4 weeks | 5 hours/week | - | [chat](https://discord.gg/QxC22rR)
+- [ ]  [Identifying Security Vulnerabilities in C/C++ Programming](https://www.coursera.org/learn/identifying-security-vulnerabilities-c-programming) 
+- [ ]  [Exploiting and Securing Vulnerabilities in Java Applications](https://www.coursera.org/learn/exploiting-securing-vulnerabilities-java-applications) 
 ##### Core applications
 - [ ]  [Databases: Modeling and Theory](https://www.edx.org/learn/databases/stanford-university-databases-modeling-and-theory)
 - [ ]  [Databases: Relational Databases and SQL](https://www.edx.org/learn/relational-databases/stanford-university-databases-relational-databases-and-sql)
@@ -89,6 +89,6 @@ Choose **one** of the following:
 - [ ]  [Cloud Computing (Specialization)](https://www.coursera.org/specializations/cloud-computing)
 - [ ]  [Data Science (Specialization)](https://www.coursera.org/specializations/jhu-data-science)
 - [ ]  [Functional Programming in Scala (Specialization)](https://www.coursera.org/specializations/scala)
-- [ ]  [Game Design and Development with Unity 2020 (Specialization)]
+- [ ]  [Game Design and Development with Unity 2020 (Specialization)](https://www.coursera.org/specializations/game-design-and-development)
 
 ___
