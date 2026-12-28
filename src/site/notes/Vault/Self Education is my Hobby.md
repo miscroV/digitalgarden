@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/vault/self-education-is-my-hobby/","contentClasses":"cards","tags":["todo"],"dg-note-properties":{"cover":"[[__Assets/adventure-time-jake.webp]]","description":"Just keep learning, Just keep learning, Just keep learning, learning learning. :)","cssclasses":["cards"],"tags":["todo"]}}
+{"dg-publish":true,"permalink":"/vault/self-education-is-my-hobby/","contentClasses":"cards","dg-note-properties":{"cover":"[[__Assets/adventure-time-jake.webp]]","description":"Just keep learning, Just keep learning, Just keep learning, learning learning. :)","cssclasses":["cards"],"tags":null}}
 ---
 
 # Self Education is my Hobby  
@@ -13,7 +13,10 @@ There are many things to learn. But I follow my interests.
 I'm planning to learn all the things, heres what I have so far:
 * [[Vault/Learning Computer Science with Open Source Society University\|Learning Computer Science with Open Source Society University]]
 * [[Vault/Learning West Coast Swing is fun\|Learning West Coast Swing is fun]]
+* [[Vault/Learning Math with OSSU\|Learning Math with OSSU]]
 
+To the end of continuous learning, I am going to place this link here. https://nptel.ac.in/courses
+This is a link to NPTEL, which is essential collection of free online courses in "about 22 disciplines." It is provided by IITs, IISc and the Ministry of Education of the Government of India.
 ___
 
 
