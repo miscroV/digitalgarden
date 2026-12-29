@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/vault/sharing-my-learning-with-digital-gardening/","contentClasses":"cards","tags":["#todo"],"dg-note-properties":{"cover":null,"description":"Digital Gardening is a hoot with obsidian","cssclasses":["cards"],"related notes":["[[__Assets/Vault Tech Stack.png]]"],"tags":["#todo"]}}
+{"dg-publish":true,"permalink":"/vault/sharing-my-learning-with-digital-gardening/","contentClasses":"cards","dg-note-properties":{"cover":null,"description":"Digital Gardening is a hoot with obsidian","cssclasses":["cards"],"related notes":["[[__Assets/Vault Tech Stack.png]]"],"tags":null}}
 ---
 
 ## Miscrov.dev 
